@@ -1,5 +1,5 @@
-# SOME DESCRIPTIVE TITLE.
-# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# Dutch translations for com.github.elework.spreadsheet package.
+# Copyright (C) 2017-2027 Spreadsheet Developers
 # This file is distributed under the same license as the com.github.elework.spreadsheet package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 #

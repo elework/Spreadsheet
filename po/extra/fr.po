@@ -1,5 +1,5 @@
 # French translations for extra package.
-# Copyright (C) 2019 THE extra'S COPYRIGHT HOLDER
+# Copyright (C) 2017-2027 Spreadsheet Developers
 # This file is distributed under the same license as the extra package.
 # NathanBnm, 2019.
 #

@@ -1,6 +1,6 @@
 /*
  * SPDX-License-Identifier: MIT
- * SPDX-FileCopyrightText: 2017-2026 Spreadsheet Developers
+ * SPDX-FileCopyrightText: 2017-2027 Spreadsheet Developers
  */
 
 public class Spreadsheet.Widgets.RoundedSquare : Gtk.DrawingArea {
